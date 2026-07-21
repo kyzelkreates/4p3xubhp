@@ -1,0 +1,16 @@
+{
+  "name": "4P3X AI™ Unbreakable Audio System Twin",
+  "short_name": "4P3X Audio Twin",
+  "description": "Interactive engineering showcase for the 4P3X AI™ Unbreakable Learning Headphones and Learning Buds.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07090d",
+  "theme_color": "#07090d",
+  "lang": "en-GB",
+  "categories": ["education", "utilities", "productivity"],
+  "icons": [
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

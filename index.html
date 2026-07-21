@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07090d">
+  <meta name="description" content="Interactive system twin showcase for the 4P3X AI™ Unbreakable Learning Headphones and Learning Buds, created by Ciaran Kelly and 4P3X AI™.">
+  <title>4P3X AI™ Unbreakable Audio System Twin</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="4P3X AI Unbreakable Audio home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span><strong>4P3X AI™</strong><small>UNBREAKABLE AUDIO</small></span>
+    </a>
+    <button class="nav-toggle icon-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+      <a href="#products">Family</a><a href="#continuity">Continuity</a>
+      <a href="#twin">System twin</a>
+      <a href="#simulation">Simulation</a>
+      <a href="#software">Software</a>
+      <a href="#blueprints">Blueprints</a>
+      <a href="#evidence">Evidence</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="contrast-toggle" type="button" aria-label="Toggle high contrast" title="High contrast">◐</button>
+      <button class="button button-small install-button" type="button" hidden>Install App</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-dark" aria-labelledby="hero-title">
+      <div class="hero-grid grid-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="live-dot"></span> R1 ENGINEERING SHOWCASE · CONCEPT / PROTOTYPE TARGET</p>
+          <h1 id="hero-title">Audio built to <em>release, recover</em> and keep learning.</h1>
+          <p class="hero-lede">A coordinated family of rugged learning headphones and rugged in-ear earbuds, engineered around safe listening, repairable armour and VexSpark™ lesson audio.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#twin">Open the system twin <span aria-hidden="true">↘</span></a>
+            <button class="button button-ghost" id="guided-tour" type="button">Start guided tour</button>
+          </div>
+          <dl class="hero-stats" aria-label="Showcase coverage">
+            <div><dt>02</dt><dd>Product twins</dd></div>
+            <div><dt>20</dt><dd>Inspectable systems</dd></div>
+            <div><dt>03</dt><dd>Engineering models</dd></div>
+            <div><dt>LOCAL</dt><dd>Offline capable</dd></div>
+          </dl>
+        </div>
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="hero-frame">
+            <img src="assets/earbuds/continuity-1.webp" width="1672" height="941" alt="Studio concept render of the rugged over-ear learning headphones, rugged in-ear learning buds and charging case" fetchpriority="high">
+            <div class="scan-line" aria-hidden="true"></div>
+            <span class="hero-label label-a">FLEXLOCK™ JOINT</span>
+            <span class="hero-label label-b">OPEN-FIT AUDIO</span>
+            <span class="hero-label label-c">USB-C DOCK</span>
+            <div class="render-meta"><span>PRODUCT FAMILY / R1</span><span>RENDER 01—03</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-rail" aria-hidden="true">
+        <span>SAFE LISTENING</span><i></i><span>CONTROLLED DISASSEMBLY</span><i></i><span>SEALED ELECTRONICS</span><i></i><span>SECURE AUDIO</span><i></i><span>REPAIRABLE ARMOUR</span>
+      </div>
+    </section>
+
+    <section class="section intro" id="products" aria-labelledby="products-title">
+      <div class="grid-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">ONE DESIGN LANGUAGE · ONE PROTECTED FAMILY</p>
+          <h2 id="products-title">Different bodies. One protected learning path.</h2>
+          <p>The headphones prioritise younger learners and long classroom sessions. The buds use a retained one-piece architecture for older learners and mobile sessions. Safety logic, firmware and VexSpark™ routing remain shared.</p>
+        </div>
+        <div class="product-cards">
+          <article class="product-card reveal" data-product-link="headphones">
+            <div class="product-card-image">
+              <img src="assets/renders/headphones-flexlock.png" width="1448" height="1086" loading="lazy" alt="Headphones with one sealed earcup released from the keyed FlexLock joint and replaceable armour pieces shown nearby">
+              <span class="status-pill amber">ACHIEVABLE PROTOTYPE</span>
+            </div>
+            <div class="product-card-body">
+              <p class="card-index">PRODUCT 01 / PRIMARY</p>
+              <h3>4P3X AI™ Unbreakable Learning Headphones</h3>
+              <p>Continuous flex headband, overload-release earcups, washable cushions, sacrificial armour and hardware-enforced listening protection.</p>
+              <ul class="mini-specs">
+                <li><span>Mass target</span><strong>≤245 g</strong></li>
+                <li><span>Runtime target</span><strong>30 h</strong></li>
+                <li><span>Fit intent</span><strong>4–12*</strong></li>
+              </ul>
+              <button class="text-button open-product" type="button" data-product="headphones">Inspect product <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+          <article class="product-card reveal" data-product-link="buds">
+            <div class="product-card-image">
+              <img src="assets/earbuds/continuity-2.webp" width="1448" height="1086" loading="lazy" alt="Rugged in-ear learning buds with flexible ear hooks, short neckband and rugged charging case">
+              <span class="status-pill violet">OLDER-LEARNER CONCEPT</span>
+            </div>
+            <div class="product-card-body">
+              <p class="card-index">PRODUCT 02 / OPTIONAL</p>
+              <h3>4P3X AI™ Unbreakable Learning Buds</h3>
+              <p>Open-fit directional pods, reboundable hooks and a short retained neckband avoid a collection of tiny loose classroom parts.</p>
+              <ul class="mini-specs">
+                <li><span>Mass target</span><strong>≤34 g</strong></li>
+                <li><span>Runtime target</span><strong>12 h</strong></li>
+                <li><span>Fit intent</span><strong>8+*</strong></li>
+              </ul>
+              <button class="text-button open-product" type="button" data-product="buds">Inspect product <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+        </div>
+        <p class="footnote">*Initial engineering age intent only. Final age grading requires anthropometric, small-parts, acoustic and supervised wear validation.</p>
+      </div>
+    </section>
+
+    <section class="section section-panel twin-section" id="twin" aria-labelledby="twin-title">
+      <div class="grid-shell wide-shell">
+        <div class="section-heading row-heading reveal">
+          <div>
+            <p class="eyebrow">INTERACTIVE HARDWARE TWIN</p>
+            <h2 id="twin-title">Inspect the load path, not just the pretty shell.</h2>
+          </div>
+          <p>Select a product, change view mode and click any highlighted subsystem. The twin distinguishes working targets from claims that still require physical validation.</p>
+        </div>
+
+        <div class="twin-workspace reveal">
+          <div class="twin-toolbar" role="toolbar" aria-label="Hardware twin controls">
+            <div class="segmented" aria-label="Product selector">
+              <button class="active" type="button" data-product-select="headphones">Headphones</button>
+              <button type="button" data-product-select="buds">Learning buds</button>
+            </div>
+            <div class="segmented view-modes" aria-label="View mode">
+              <button class="active" type="button" data-view="render">Render</button>
+              <button type="button" data-view="engineering">Engineering</button>
+              <button type="button" data-view="exploded">Exploded</button>
+            </div>
+            <div class="twin-tools">
+              <button class="tool-button" type="button" id="rotate-left" aria-label="Rotate twin left">↶</button>
+              <button class="tool-button" type="button" id="rotate-reset" aria-label="Reset twin rotation">◎</button>
+              <button class="tool-button" type="button" id="rotate-right" aria-label="Rotate twin right">↷</button>
+              <button class="tool-button labelled" type="button" id="xray-toggle" aria-pressed="false">X-RAY</button>
+            </div>
+          </div>
+
+          <div class="twin-main">
+            <div class="twin-stage" id="twin-stage" tabindex="0" aria-label="Interactive product twin. Use left and right arrow keys to rotate.">
+              <div class="stage-grid" aria-hidden="true"></div>
+              <div class="axis-label axis-x">X</div><div class="axis-label axis-y">Y</div><div class="axis-label axis-z">Z</div>
+              <div id="twin-render" class="twin-render"></div>
+              <div class="stage-hud top-left"><span class="pulse-dot"></span><span id="twin-state-label">R1 / ASSEMBLED</span></div>
+              <div class="stage-hud bottom-left"><span>DRAG TO ROTATE</span><span>CLICK HOTSPOTS</span></div>
+              <div class="stage-hud bottom-right"><span id="view-angle">Y 0°</span><span>ZOOM 100%</span></div>
+            </div>
+
+            <aside class="component-panel" aria-live="polite">
+              <div class="component-panel-head">
+                <span class="component-number" id="component-number">H01</span>
+                <span class="status-pill green" id="component-status">PROTOTYPE TARGET</span>
+              </div>
+              <p class="eyebrow" id="component-category">STRUCTURE</p>
+              <h3 id="component-name">Continuous Flex Headband</h3>
+              <p id="component-description">Select any highlighted component to inspect its role, material strategy, design load and verification route.</p>
+              <dl class="component-data">
+                <div><dt>Material</dt><dd id="component-material">Spring core + overmould</dd></div>
+                <div><dt>Design input</dt><dd id="component-load">Repeated flex / torsion</dd></div>
+                <div><dt>Verification</dt><dd id="component-test">FEA + cycle rig</dd></div>
+                <div><dt>Service path</dt><dd id="component-service">Module replacement</dd></div>
+              </dl>
+              <div class="component-actions">
+                <button class="button button-small button-primary" id="isolate-component" type="button">Isolate</button>
+                <button class="button button-small button-ghost" id="animate-component" type="button">Show function</button>
+              </div>
+              <div class="integrity-meter">
+                <div><span>Evidence maturity</span><strong id="maturity-value">45%</strong></div>
+                <div class="meter-track"><i id="maturity-bar" style="width:45%"></i></div>
+                <small>Concept evidence is not certification.</small>
+              </div>
+            </aside>
+          </div>
+
+          <div class="component-strip" id="component-strip" aria-label="Component list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section simulation-section" id="simulation" aria-labelledby="simulation-title">
+      <div class="grid-shell">
+        <div class="section-heading row-heading reveal">
+          <div><p class="eyebrow">LIVE ENGINEERING LAB</p><h2 id="simulation-title">Change the inputs. See what the physics says.</h2></div>
+          <p>These transparent screening models expose the assumptions. They guide prototypes; they do not replace instrumented testing, FEA or an accredited laboratory.</p>
+        </div>
+
+        <div class="lab-tabs reveal" role="tablist" aria-label="Simulation selection">
+          <button class="active" type="button" role="tab" aria-selected="true" aria-controls="drop-lab" id="drop-tab" data-lab="drop-lab">Drop & release</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="audio-lab" id="audio-tab" data-lab="audio-lab">Safe listening dose</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="battery-lab" id="battery-tab" data-lab="battery-lab">Battery runtime</button>
+        </div>
+
+        <div class="lab-panel active reveal" id="drop-lab" role="tabpanel" aria-labelledby="drop-tab">
+          <div class="lab-visual impact-visual">
+            <div class="height-scale" aria-hidden="true"><span>2.0 m</span><span>1.5 m</span><span>1.0 m</span><span>0.5 m</span><span>0 m</span></div>
+            <div class="drop-object" id="drop-object" aria-hidden="true"><span></span><i></i><i></i></div>
+            <div class="impact-floor"></div>
+            <button class="button button-primary run-sim" id="run-drop" type="button">Run drop simulation</button>
+          </div>
+          <div class="lab-controls">
+            <p class="eyebrow">SIMULATION 01 / ENERGY SCREEN</p>
+            <h3>Drop energy and controlled release</h3>
+            <label class="range-control" for="drop-height">
+              <span><b>Drop height</b><output id="drop-height-output">1.20 m</output></span>
+              <input id="drop-height" type="range" min="0.3" max="2" step="0.1" value="1.2">
+            </label>
+            <label class="range-control" for="drop-mass">
+              <span><b>Product mass</b><output id="drop-mass-output">0.245 kg</output></span>
+              <input id="drop-mass" type="range" min="0.18" max="0.32" step="0.005" value="0.245">
+            </label>
+            <label class="range-control" for="stop-distance">
+              <span><b>Effective stop distance</b><output id="stop-distance-output">8 mm</output></span>
+              <input id="stop-distance" type="range" min="3" max="16" step="1" value="8">
+            </label>
+            <div class="result-grid">
+              <div><span>Potential energy</span><strong id="energy-result">2.88 J</strong></div>
+              <div><span>Mean stop force*</span><strong id="force-result">360 N</strong></div>
+              <div><span>Release response</span><strong id="release-result" class="good-text">ARMOUR ABSORBS</strong></div>
+            </div>
+            <p class="formula"><span>E = mgh</span><span>F̄ ≈ E / s</span></p>
+            <p class="model-note">*Mean energy-equivalent force, not the true peak. Final values require impact pulse measurement and nonlinear material modelling.</p>
+          </div>
+        </div>
+
+        <div class="lab-panel" id="audio-lab" role="tabpanel" aria-labelledby="audio-tab" hidden>
+          <div class="lab-visual dose-visual">
+            <div class="dose-ring" id="dose-ring"><span><strong id="dose-percent">20%</strong><small>weekly allowance</small></span></div>
+            <div class="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <button class="button button-ghost" id="play-vexspark" type="button">▶ Hear VexSpark™ demo</button>
+          </div>
+          <div class="lab-controls">
+            <p class="eyebrow">SIMULATION 02 / WHO–ITU REFERENCE MODEL</p>
+            <h3>Weekly listening-dose estimator</h3>
+            <label class="range-control" for="sound-level">
+              <span><b>Average listening level</b><output id="sound-level-output">72 dBA</output></span>
+              <input id="sound-level" type="range" min="60" max="88" step="1" value="72">
+            </label>
+            <label class="range-control" for="session-minutes">
+              <span><b>Session duration</b><output id="session-minutes-output">60 min</output></span>
+              <input id="session-minutes" type="range" min="15" max="240" step="15" value="60">
+            </label>
+            <label class="range-control" for="days-week">
+              <span><b>Sessions per week</b><output id="days-week-output">5</output></span>
+              <input id="days-week" type="range" min="1" max="14" step="1" value="5">
+            </label>
+            <div class="result-grid">
+              <div><span>Weekly listening</span><strong id="weekly-hours">5.0 h</strong></div>
+              <div><span>Allowance at level</span><strong id="allowed-hours">80.0 h</strong></div>
+              <div><span>Model state</span><strong id="dose-state" class="good-text">WITHIN REFERENCE</strong></div>
+            </div>
+            <p class="formula"><span>T(L) = 40 × 2<sup>(75−L)/3</sup></span><span>D = t / T(L)</span></p>
+            <p class="model-note">Sensitive-user reference: 75 dBA for 40 hours per seven days with a 3 dB exchange rate. Individual risk varies.</p>
+          </div>
+        </div>
+
+        <div class="lab-panel" id="battery-lab" role="tabpanel" aria-labelledby="battery-tab" hidden>
+          <div class="lab-visual battery-visual">
+            <div class="battery-pack" aria-hidden="true"><i id="battery-fill"></i><span>Li-ion<br>protected</span></div>
+            <div class="power-flow" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span class="runtime-big"><strong id="runtime-result-large">31.1</strong> hours</span>
+          </div>
+          <div class="lab-controls">
+            <p class="eyebrow">SIMULATION 03 / ENERGY BUDGET</p>
+            <h3>Usable-energy runtime estimator</h3>
+            <label class="range-control" for="battery-capacity">
+              <span><b>Cell capacity</b><output id="battery-capacity-output">800 mAh</output></span>
+              <input id="battery-capacity" type="range" min="300" max="1200" step="50" value="800">
+            </label>
+            <label class="range-control" for="system-power">
+              <span><b>Average system power</b><output id="system-power-output">86 mW</output></span>
+              <input id="system-power" type="range" min="45" max="180" step="1" value="86">
+            </label>
+            <label class="range-control" for="derating">
+              <span><b>Usable-energy factor</b><output id="derating-output">90%</output></span>
+              <input id="derating" type="range" min="70" max="95" step="1" value="90">
+            </label>
+            <div class="result-grid">
+              <div><span>Nominal energy</span><strong id="energy-wh">2.96 Wh</strong></div>
+              <div><span>Usable energy</span><strong id="usable-wh">2.66 Wh</strong></div>
+              <div><span>Runtime target</span><strong id="runtime-state" class="good-text">TARGET MET</strong></div>
+            </div>
+            <p class="formula"><span>W<sub>n</sub> = V × Ah</span><span>t = W<sub>n</sub>η / P̄</span></p>
+            <p class="model-note">Screening estimate at 3.7 V nominal. Cold temperature, ageing, peak radio loads and charge reserve must be added during detailed design.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-panel software-section" id="software" aria-labelledby="software-title">
+      <div class="grid-shell wide-shell">
+        <div class="section-heading row-heading reveal">
+          <div><p class="eyebrow">INTERACTIVE SOFTWARE TWIN</p><h2 id="software-title">VexSpark™ speaks. The Safety Agent protects.</h2></div>
+          <p>VexSpark™ remains the learner-facing guide. The 4P3X AI™ Safety Agent independently owns acoustic exposure, pairing, privacy, integrity and intervention.</p>
+        </div>
+
+        <div class="software-workspace reveal">
+          <div class="architecture-canvas" id="architecture-canvas" aria-label="Interactive software architecture">
+            <svg class="architecture-links" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M175 115 C290 115 305 215 410 215"/><path d="M175 310 C295 310 300 235 410 235"/>
+              <path d="M175 500 C295 500 310 275 410 255"/><path d="M590 235 C690 235 690 130 810 130"/>
+              <path d="M590 235 C690 235 690 310 810 310"/><path d="M590 235 C690 235 690 500 810 500"/>
+            </svg>
+            <button class="arch-node node-vex" type="button" data-module="vexspark"><span>01</span><small>LEARNER LAYER</small><strong>VexSpark™ Audio Service</strong><em>Narration · prompts · replay</em></button>
+            <button class="arch-node node-policy" type="button" data-module="policy"><span>02</span><small>POLICY INPUT</small><strong>Parent & Teacher Controls</strong><em>Profiles · schedules · limits</em></button>
+            <button class="arch-node node-dose" type="button" data-module="dose"><span>03</span><small>LOCAL EVIDENCE</small><strong>Acoustic Dose Store</strong><em>7-day rolling allowance</em></button>
+            <button class="arch-node node-agent active" type="button" data-module="agent"><span>04</span><small>PROTECTION CORE</small><strong>4P3X AI™ Safety Agent</strong><em>Authorise · limit · intervene</em></button>
+            <button class="arch-node node-route" type="button" data-module="transport"><span>05</span><small>SECURE TRANSPORT</small><strong>Audio Router + Bluetooth</strong><em>Authenticated device path</em></button>
+            <button class="arch-node node-dsp" type="button" data-module="dsp"><span>06</span><small>DEVICE ENFORCEMENT</small><strong>DSP + Hardware Limiter</strong><em>Calibrated output ceiling</em></button>
+            <button class="arch-node node-driver" type="button" data-module="driver"><span>07</span><small>PHYSICAL OUTPUT</small><strong>Acoustic Driver</strong><em>Speech-focused tuning</em></button>
+          </div>
+
+          <aside class="software-inspector">
+            <div class="software-inspector-head"><span class="status-pill green">LOCAL-FIRST</span><span id="module-id">MODULE 04</span></div>
+            <p class="eyebrow" id="module-layer">PROTECTION CORE</p>
+            <h3 id="module-name">4P3X AI™ Safety Agent</h3>
+            <p id="module-description">Evaluates identity, policy, acoustic dose and hardware state before allowing lesson audio to reach the driver.</p>
+            <ul id="module-functions" class="check-list">
+              <li>Hard maximum-output policy</li><li>Rolling exposure calculation</li><li>Joint integrity and reconnection check</li><li>Parent/teacher event audit</li>
+            </ul>
+            <div class="state-controls">
+              <h4>State controls</h4>
+              <button class="state-button" type="button" data-event="pair"><span>Pair accessory</span><i>READY</i></button>
+              <button class="state-button" type="button" data-event="lesson"><span>Start VexSpark™ lesson</span><i>IDLE</i></button>
+              <button class="state-button" type="button" data-event="release"><span>Simulate joint release</span><i>SAFE</i></button>
+              <button class="state-button" type="button" data-event="reattach"><span>Run reconnection check</span><i>WAITING</i></button>
+              <button class="state-button" type="button" data-event="mic"><span>Microphone privacy</span><i>MUTED</i></button>
+            </div>
+          </aside>
+          <div class="event-console">
+            <div class="console-head"><span>LIVE SYSTEM EVENTS</span><button id="clear-events" type="button">CLEAR</button></div>
+            <ol id="event-log" aria-live="polite"><li><time>00:00.000</time><span class="event-ok">SYSTEM</span> Offline twin initialised; no cloud dependency.</li></ol>
+          </div>
+        </div>
+
+        <div class="connection-map reveal" aria-labelledby="connection-title">
+          <div class="connection-copy"><p class="eyebrow">DEVICE ECOSYSTEM</p><h3 id="connection-title">One accessory profile across both 4P3X device families.</h3><p>The final protocol is designed to connect to the rugged kids mobile/tablet family, the V1–V9 mobile/tablet family and the VexSpark™ 3D Matrix Base without giving any accessory unrestricted access.</p></div>
+          <div class="connection-devices">
+            <div class="device-node"><i class="phone-icon"></i><span>Rugged Mobile<br><small>V1–V3+</small></span></div>
+            <div class="device-node"><i class="tablet-icon"></i><span>Rugged Tablet<br><small>V1–V3+</small></span></div>
+            <div class="device-node core-node"><i class="headset-icon"></i><span>Secure Audio<br><small>THIS SYSTEM</small></span></div>
+            <div class="device-node"><i class="matrix-icon"></i><span>3D Matrix Base<br><small>SYNC TARGET</small></span></div>
+            <div class="device-node"><i class="family-icon"></i><span>Mobile / Tablet<br><small>V1–V9</small></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blueprints-section" id="blueprints" aria-labelledby="blueprints-title">
+      <div class="grid-shell wide-shell">
+        <div class="section-heading row-heading reveal">
+          <div><p class="eyebrow">DIMENSIONED ENGINEERING DRAWINGS</p><h2 id="blueprints-title">Blueprints with assumptions exposed.</h2></div>
+          <p>Dimensions and load windows are R1 design targets, not measured production values. Every sheet carries its maturity state and verification requirement.</p>
+        </div>
+        <div class="blueprint-tabs reveal" role="tablist" aria-label="Blueprint sheets">
+          <button class="active" type="button" role="tab" aria-selected="true" data-blueprint="general">General arrangement</button>
+          <button type="button" role="tab" aria-selected="false" data-blueprint="flexlock">FlexLock™ joint</button>
+          <button type="button" role="tab" aria-selected="false" data-blueprint="acoustic">Acoustic stack</button>
+          <button type="button" role="tab" aria-selected="false" data-blueprint="buds">Learning buds</button>
+          <button type="button" role="tab" aria-selected="false" data-blueprint="case">Charging case</button>
+        </div>
+        <div class="blueprint-board reveal">
+          <div class="blueprint-sheet-head"><span id="sheet-number">DWG H-001</span><strong id="sheet-title">HEADPHONES · GENERAL ARRANGEMENT</strong><span>REV R1 · TARGET DIMENSIONS</span></div>
+          <div id="blueprint-canvas" class="blueprint-canvas"></div>
+          <div class="blueprint-title-block">
+            <div><small>PROJECT</small><strong>4P3X AI™ UNBREAKABLE AUDIO</strong></div>
+            <div><small>CREATOR</small><strong>CIARAN KELLY + 4P3X AI™</strong></div>
+            <div><small>SCALE</small><strong>DIAGRAMMATIC</strong></div>
+            <div><small>STATUS</small><strong>R1 / NOT FOR MANUFACTURE</strong></div>
+          </div>
+        </div>
+        <div class="drawing-register reveal" id="drawing-register"></div>
+      </div>
+    </section>
+
+    <section class="section section-panel evidence-section" id="evidence" aria-labelledby="evidence-title">
+      <div class="grid-shell">
+        <div class="section-heading row-heading reveal">
+          <div><p class="eyebrow">ENGINEERING EVIDENCE & VALIDATION</p><h2 id="evidence-title">No fake green ticks.</h2></div>
+          <p>This register separates calculations and design intent from physical evidence, compliance testing and certification still required before manufacture.</p>
+        </div>
+        <div class="evidence-dashboard reveal">
+          <div class="evidence-summary">
+            <div class="maturity-gauge"><span><strong>38</strong><small>/100</small></span></div>
+            <div><p class="eyebrow">CURRENT MATURITY</p><h3>R1 system concept</h3><p>Architecture and transparent screening models are present. CAD, prototypes, measured acoustics and laboratory evidence remain open.</p></div>
+          </div>
+          <div class="evidence-legend"><span><i class="complete"></i>Present in showcase</span><span><i class="planned"></i>Planned validation</span><span><i class="external"></i>Independent evidence</span></div>
+        </div>
+        <div class="evidence-table-wrap reveal">
+          <table class="evidence-table">
+            <thead><tr><th>Evidence item</th><th>Method / reference</th><th>Current state</th><th>Gate</th></tr></thead>
+            <tbody id="evidence-body"></tbody>
+          </table>
+        </div>
+        <div class="standards-grid reveal">
+          <article><span>HEARING</span><h3>WHO–ITU H.870</h3><p>Safe-listening architecture and rolling sound-allowance model for sensitive users.</p></article>
+          <article><span>PRODUCT SAFETY</span><h3>IEC 62368-1</h3><p>Hazard-based safeguards for audio, information and communication equipment.</p></article>
+          <article><span>ACOUSTIC OUTPUT</span><h3>EN 50332 series</h3><p>Headphone output, matching and sound-dose measurement methodology.</p></article>
+          <article><span>BATTERY</span><h3>IEC 62133-2 / UN 38.3</h3><p>Portable lithium-system safety and transport test requirements.</p></article>
+          <article><span>RUGGEDNESS</span><h3>IEC 60068 / IEC 60529</h3><p>Shock, rough-handling and verified enclosure ingress tests.</p></article>
+          <article><span>RADIO</span><h3>UK RER / ETSI</h3><p>Bluetooth radio safety, EMC, spectrum use and market documentation.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="grid-shell wide-shell">
+        <div class="section-heading row-heading reveal"><div><p class="eyebrow">HIGH-DEFINITION DESIGN GALLERY</p><h2 id="gallery-title">Product, mechanism and retained-bud studies.</h2></div><p>Original concept imagery is paired with code-native diagrams so presentation quality never replaces engineering clarity.</p></div>
+        <div class="gallery-grid reveal">
+          <button class="gallery-item gallery-wide" type="button" data-gallery="family"><img src="assets/earbuds/continuity-1.webp" width="1672" height="941" loading="lazy" alt="Full product family studio render"><span><b>01</b> Product family hero</span></button>
+          <button class="gallery-item" type="button" data-gallery="headphones"><img src="assets/renders/headphones-flexlock.png" width="1448" height="1086" loading="lazy" alt="FlexLock headphone mechanism concept"><span><b>02</b> FlexLock™ mechanism</span></button>
+          <button class="gallery-item" type="button" data-gallery="buds"><img src="assets/earbuds/continuity-2.webp" width="1448" height="1086" loading="lazy" alt="Rugged in-ear learning buds concept"><span><b>03</b> Rugged in-ear buds</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section continuity-section" id="continuity" aria-labelledby="continuity-title"><div class="grid-shell"><div class="section-heading"><p class="eyebrow">DESIGN CONTINUITY LOCK</p><h2 id="continuity-title">One earbud. One ArmourCharge language.</h2><p>Every supplied view now belongs to the same rugged product family: faceted protective shells, reinforced dark elastomer armour, metallic structural accents, silicone in-ear tips and restrained green/purple system lighting. Exploded and electronic views are presented as internal layers of this same exterior architecture, subject to validation.</p></div><div class="continuity-grid"><figure class="continuity-card"><picture><source srcset="assets/earbuds/continuity-1.avif" type="image/avif"><img src="assets/earbuds/continuity-1.webp" width="1672" height="941" loading="lazy" alt="4P3X AI™ rugged earbud and ArmourCharge concept view 1"></picture><figcaption>Family continuity view 01 · Concept engineering architecture</figcaption></figure><figure class="continuity-card"><picture><source srcset="assets/earbuds/continuity-2.avif" type="image/avif"><img src="assets/earbuds/continuity-2.webp" width="1672" height="941" loading="lazy" alt="4P3X AI™ rugged earbud and ArmourCharge concept view 2"></picture><figcaption>Family continuity view 02 · Concept engineering architecture</figcaption></figure><figure class="continuity-card"><picture><source srcset="assets/earbuds/continuity-3.avif" type="image/avif"><img src="assets/earbuds/continuity-3.webp" width="1672" height="941" loading="lazy" alt="4P3X AI™ rugged earbud and ArmourCharge concept view 3"></picture><figcaption>Family continuity view 03 · Concept engineering architecture</figcaption></figure><figure class="continuity-card"><picture><source srcset="assets/earbuds/continuity-4.avif" type="image/avif"><img src="assets/earbuds/continuity-4.webp" width="1672" height="941" loading="lazy" alt="4P3X AI™ rugged earbud and ArmourCharge concept view 4"></picture><figcaption>Family continuity view 04 · Concept engineering architecture</figcaption></figure><figure class="continuity-card"><picture><source srcset="assets/earbuds/continuity-5.avif" type="image/avif"><img src="assets/earbuds/continuity-5.webp" width="1672" height="941" loading="lazy" alt="4P3X AI™ rugged earbud and ArmourCharge concept view 5"></picture><figcaption>Family continuity view 05 · Concept engineering architecture</figcaption></figure><figure class="continuity-card"><picture><source srcset="assets/earbuds/continuity-6.avif" type="image/avif"><img src="assets/earbuds/continuity-6.webp" width="1672" height="941" loading="lazy" alt="4P3X AI™ rugged earbud and ArmourCharge concept view 6"></picture><figcaption>Family continuity view 06 · Concept engineering architecture</figcaption></figure></div><div class="continuity-spec"><strong>Continuity rule for physical and digital twins</strong><p>The 3D twins must retain the same earbud faceplate silhouette, nozzle angle, shell proportions, contact positions, logo-plate location, case footprint, protected hinge, corner bumpers and charging-well geometry shown in these approved references. Modes may reveal or separate parts but must not substitute a different product body.</p></div></div></section>
+<section class="section final-cta">
+      <div class="grid-shell final-cta-grid reveal">
+        <div><p class="eyebrow">NEXT ENGINEERING GATE</p><h2>From transparent concept to measurable prototype.</h2><p>Freeze anthropometric inputs, complete parametric CAD, build instrumented prototypes, then validate drop, release, fit, acoustics, battery, RF and hygiene performance.</p></div>
+        <div class="gate-list"><span><b>01</b> CAD + tolerance stack</span><span><b>02</b> Alpha mechanical rigs</span><span><b>03</b> Acoustic calibration</span><span><b>04</b> DVT / compliance lab</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="grid-shell footer-grid">
+      <div class="brand footer-brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span><strong>4P3X AI™</strong><small>UNBREAKABLE AUDIO</small></span></div>
+      <p>Powered by 4P3X Intelligent AI™<br>Created by Kyzel Kreates™</p>
+      <p class="creator">Created by <strong>Ciaran Kelly</strong> and <strong>4P3X AI™</strong></p>
+      <a href="#top">Return to top ↑</a>
+    </div>
+    <div class="footer-legal grid-shell"><span>R1 engineering showcase · July 2026</span><span>Concept targets are not certification or manufacturing approval.</span></div>
+  <div class="ip-notice"><p>All original concepts, product and industrial designs, engineering architectures, digital twins, software structures, algorithms, diagrams, processes, text and visual assets presented within the 4P3X AI™ Unbreakable Audio System are identified as intellectual property of Kyzel Kreates™, Ciaran Kelly and 4P3X AI™, except acknowledged third-party rights. No permission is granted to reproduce, manufacture, adapt, distribute, reverse engineer or commercially exploit them without prior written authorisation.</p><a href="ip.html">Intellectual Property</a></div></footer>
+
+  <dialog class="image-dialog" id="image-dialog">
+    <button class="dialog-close" type="button" aria-label="Close image">×</button>
+    <img id="dialog-image" src="assets/earbuds/continuity-1.webp" width="1672" height="941" alt="">
+    <div><span id="dialog-index">01</span><strong id="dialog-title">Product family hero</strong></div>
+  </dialog>
+
+  <dialog class="tour-dialog" id="tour-dialog">
+    <div class="tour-progress"><i id="tour-progress-bar"></i></div>
+    <button class="dialog-close" type="button" aria-label="Close guided tour">×</button>
+    <p class="eyebrow" id="tour-step-label">GUIDED TOUR · 1 OF 5</p>
+    <h2 id="tour-heading">Two products, one safety architecture.</h2>
+    <p id="tour-copy">The over-ear design serves long classroom sessions; the retained buds support older learners without loose true-wireless pieces.</p>
+    <div class="tour-actions"><button class="button button-ghost" id="tour-prev" type="button" disabled>Back</button><button class="button button-primary" id="tour-next" type="button">Next</button></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
